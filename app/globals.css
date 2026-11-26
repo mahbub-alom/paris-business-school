@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "icons";
+  src: url("/fonts/icons.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+:root {
+  --pbs-primary: #0F5132;
+  --pbs-accent: #D97706;
+  --pbs-surface: #F1F5F9;
+  --pbs-dark-surface: #1E293B;
+  --pbs-slate: #334155;
+  --pbs-white: #FFFFFF;
+}
+
+html,
+body {
+  font-family: var(--font-sans), sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  color: #000000;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+* {
+  font-style: normal;
+}
+
+/* Icons Font */
+.psb-icon {
+  font-family: "icons" !important;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+}
+.icons-psb-telephone::before {
+  content: "\e937";
+}
+.icons-psb-contact::before {
+  content: "\e91c";
+}
+
+/* Pill CTAs */
+.cta-psb {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.4375rem 1.875rem;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.2;
+  border-radius: 3.3125rem;
+  border-width: 1px;
+  border-style: solid;
+  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, transform 0.15s ease-in-out;
+  width: fit-content;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.cta-blue-psb {
+  color: #ffffff;
+  background-color: #0F5132;
+  border-color: #0F5132;
+}
+.cta-blue-psb:hover {
+  color: #0F5132;
+  background-color: #ffffff;
+}
+
+.cta-magenta-psb {
+  color: #ffffff;
+  background-color: #D97706;
+  border-color: #D97706;
+}
+.cta-magenta-psb:hover {
+  color: #D97706;
+  background-color: transparent;
+}
+
+.cta-black-psb {
+  color: #ffffff;
+  background-color: #334155;
+  border-color: #334155;
+}
+.cta-black-psb:hover {
+  color: #334155;
+  background-color: #ffffff;
+}
+
+.cta-white-psb {
+  color: #000000;
+  background-color: #ffffff;
+  border-color: #ffffff;
+}
+.cta-white-psb:hover {
+  color: #ffffff;
+  background-color: transparent;
+}
+
+/* Accent arrow prefix for section headings */
+.arrow-right-magenta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+.arrow-right-magenta::before {
+  content: "→";
+  color: #D97706;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.cta-link {
+  color: #D97706;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cta-link:hover {
+  color: #B45309;
+}
